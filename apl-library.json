@@ -1,0 +1,20 @@
+{
+  "name": "readable_password",
+  "package": "readable-password",
+  "version": "1.0.0",
+  "title": "مكتبة readable_password للغة APL",
+  "description": "مكتبة readable_password للغة APL. كلمات عربية للغة APL تلف حزمة readable_password.",
+  "entry": "readable_password_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "readable-password"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "readable_password"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-readable_password"
+}
