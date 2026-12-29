@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة readable_password للغة APL
 
 مكتبة readable_password للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `readable_password`.
